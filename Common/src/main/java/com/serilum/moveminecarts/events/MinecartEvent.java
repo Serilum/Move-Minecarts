@@ -25,7 +25,7 @@ public class MinecartEvent {
 
 		Entity pickedUpMinecart = pickedUpMinecarts.get(playerName);
 		for (Entity passenger : pickedUpMinecart.getPassengers()) {
-			if (passenger.is(player)) {
+			if (passenger == player) {
 				pickedUpMinecarts.remove(playerName);
 				return;
 			}

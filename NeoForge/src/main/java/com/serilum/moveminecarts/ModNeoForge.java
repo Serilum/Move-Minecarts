@@ -1,7 +1,7 @@
 package com.serilum.moveminecarts;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.moveminecarts.neoforge.events.NeoForgeMinecartEvent;
 import com.serilum.moveminecarts.util.Reference;
 import net.neoforged.neoforge.common.NeoForge;
