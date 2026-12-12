@@ -2,6 +2,7 @@ package com.serilum.moveminecarts;
 
 import com.serilum.collective.check.RegisterMod;
 import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.moveminecarts.forge.config.IntegrateForgeConfig;
 import com.serilum.moveminecarts.forge.events.ForgeMinecartEvent;
 import com.serilum.moveminecarts.util.Reference;
 import net.minecraftforge.eventbus.api.bus.BusGroup;
@@ -22,6 +23,8 @@ public class ModForge {
 
 		setGlobalConstants();
 		ModCommon.init();
+
+		IntegrateForgeConfig.registerScreen(modLoadingContext);
 
 		RegisterMod.register(Reference.NAME, Reference.MOD_ID, Reference.VERSION, Reference.ACCEPTED_VERSIONS);
 	}
