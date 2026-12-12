@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "moveminecarts",
-  "version": "4.0",
+  "version": "5.0",
 
   "name": "Move Minecarts",
   "description": "Allows players to easily pick up and move minecarts without breaking them.",
@@ -16,20 +16,20 @@
   "icon": "icon.png",
 
   "environment": "*",
-  "entrypoints": { "main": [ "com.serilum.moveminecarts.ModFabric" ] },
+  "entrypoints": { "main": [ "com.serilum.moveminecarts.ModFabric" ], "modmenu": [ "com.serilum.moveminecarts.fabric.config.IntegrateModMenu" ] },
 
   "depends": {
     "fabricloader": ">=0.12.5",
     "fabric": "*",
     "minecraft": ">=1.20",
     "java": ">=17",
-    "collective": ">=8.40"
+    "collective": ">=8.96"
   },
 
   "custom": {
     "modmenu": {
       "links": {
-        "Donate <3" : "https://serilum.com/donate"
+        "❤ Patreon" : "https://link.serilum.com/patreon"
       }
     }
   },
@@ -41,8 +41,6 @@
 	  "If you would like to contribute too, check out https://serilum.com/donate",
 	  " ",
 	  "Membership sponsors:",
-	  " Andrean Olgo",
-	  " AnyankaT",
 	  " aternosorg",
 	  " Cherriesaurus",
 	  " Linda Jansen",
